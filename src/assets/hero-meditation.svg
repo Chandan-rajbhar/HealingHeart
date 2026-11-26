@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 120" width="170" height="120" fill="none">
+  <defs>
+    <!-- Warm amber-peach sun glow behind lotus -->
+    <radialGradient id="lotusSunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FED7AA" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FED7AA" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Base wave gradient -->
+    <linearGradient id="lotusWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DCD6FE" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#E8E2FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D8CEFE" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <!-- Center petal gradient -->
+    <linearGradient id="petalCenterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7B68FF"/>
+      <stop offset="100%" stop-color="#9E8DFF"/>
+    </linearGradient>
+
+    <!-- Middle petals gradient -->
+    <linearGradient id="petalMidGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8877FF"/>
+      <stop offset="100%" stop-color="#A99BFF"/>
+    </linearGradient>
+
+    <!-- Outer petals gradient -->
+    <linearGradient id="petalOuterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9B8DFF"/>
+      <stop offset="100%" stop-color="#B8ABFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Sun Glow Circle -->
+  <circle cx="116" cy="56" r="32" fill="url(#lotusSunGlow)"/>
+
+  <!-- Floating Sparkles / Dots matching image -->
+  <!-- Top Left purple dot -->
+  <circle cx="86" cy="34" r="2.5" fill="#A78BFA" opacity="0.85"/>
+  <!-- Top Right purple dot -->
+  <circle cx="145" cy="28" r="2.5" fill="#A78BFA" opacity="0.85"/>
+  <!-- Middle Right warm golden dot -->
+  <circle cx="142" cy="52" r="1.8" fill="#F59E0B" opacity="0.75"/>
+
+  <!-- Lower outer petals -->
+  <!-- Outer left petal -->
+  <path d="M116 78 C94 77 78 72 82 62 C86 52 102 64 116 76 Z" fill="url(#petalOuterGrad)"/>
+  <!-- Outer right petal -->
+  <path d="M116 78 C138 77 154 72 150 62 C146 52 130 64 116 76 Z" fill="url(#petalOuterGrad)"/>
+
+  <!-- Mid left petal -->
+  <path d="M116 78 C98 64 88 44 98 39 C107 34 114 56 116 76 Z" fill="url(#petalMidGrad)"/>
+  <!-- Mid right petal -->
+  <path d="M116 78 C134 64 144 44 134 39 C125 34 118 56 116 76 Z" fill="url(#petalMidGrad)"/>
+
+  <!-- Tall central petal -->
+  <path d="M116 78 C106 60 106 36 116 28 C126 36 126 60 116 78 Z" fill="url(#petalCenterGrad)"/>
+
+  <!-- Gentle undulating wave at the base -->
+  <path d="M70 82 C90 76 110 84 135 77 C150 73 160 76 170 78 L170 105 L70 105 Z" fill="url(#lotusWaveGrad)"/>
+</svg>

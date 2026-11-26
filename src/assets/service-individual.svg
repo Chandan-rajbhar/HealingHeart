@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <linearGradient id="siG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="140" rx="16" fill="url(#siG)"/>
+  <circle cx="100" cy="70" r="48" fill="#6366F1" opacity="0.12"/>
+  <!-- Cozy armchair -->
+  <path d="M55 110 L55 85 Q55 65 80 65 L120 65 Q145 65 145 85 L145 110 Z" fill="#6D5BFF" opacity="0.9"/>
+  <path d="M68 85 L132 85 Q136 105 132 115 L68 115 Q64 105 68 85 Z" fill="#8B7BFF"/>
+  <!-- Floating heart -->
+  <path d="M152 42 C152 35 144 32 139 37 C134 32 126 35 126 42 C126 52 139 60 139 60 C139 60 152 52 152 42 Z" fill="#EC4899"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EBE5FF"/>
+      <stop offset="100%" stop-color="#CFBFFF"/>
+    </linearGradient>
+    <linearGradient id="sHair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A3022"/>
+      <stop offset="100%" stop-color="#2D1A10"/>
+    </linearGradient>
+    <linearGradient id="sSkin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEE2D5"/>
+      <stop offset="100%" stop-color="#F6C4B0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="60" fill="url(#sBg)"/>
+  <!-- Hair back -->
+  <ellipse cx="60" cy="58" rx="30" ry="34" fill="url(#sHair)"/>
+  <path d="M34 60 C32 95 44 110 60 112 C76 110 88 95 86 60 Z" fill="url(#sHair)"/>
+  <!-- Lavender Top -->
+  <path d="M22 120 C24 94 60 94 98 120 Z" fill="#6D5BFF"/>
+  <!-- Neck -->
+  <rect x="52" y="72" width="16" height="20" rx="6" fill="url(#sSkin)"/>
+  <!-- Head -->
+  <ellipse cx="60" cy="58" rx="22" ry="25" fill="url(#sSkin)"/>
+  <!-- Front hair styling -->
+  <path d="M38 52 C45 36 75 36 82 52 C74 42 46 42 38 52 Z" fill="url(#sHair)"/>
+  <path d="M38 50 C36 68 39 80 43 75 C41 62 42 54 38 50 Z" fill="url(#sHair)"/>
+  <path d="M82 50 C84 68 81 80 77 75 C79 62 78 54 82 50 Z" fill="url(#sHair)"/>
+  <!-- Eyes -->
+  <circle cx="51" cy="57" r="2.2" fill="#2E1C14"/>
+  <circle cx="69" cy="57" r="2.2" fill="#2E1C14"/>
+  <!-- Soft Blushing -->
+  <ellipse cx="46" cy="65" rx="4" ry="2.5" fill="#F87171" opacity="0.35"/>
+  <ellipse cx="74" cy="65" rx="4" ry="2.5" fill="#F87171" opacity="0.35"/>
+  <!-- Smile -->
+  <path d="M54 67 Q60 73 66 67" stroke="#A84343" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
