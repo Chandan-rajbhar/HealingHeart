@@ -6,6 +6,7 @@ import StatCard from '../components/cards/StatCard';
 import MetricCard from '../components/cards/MetricCard';
 import AchievementCard from '../components/cards/AchievementCard';
 import { userProfile, progressMetrics, achievements } from '../data/mockData';
+import profileBg from '../assets/profile-bg.jpg';
 
 export default function ProfileScreen() {
   const [activePeriod, setActivePeriod] = useState('Month');
@@ -14,14 +15,24 @@ export default function ProfileScreen() {
 
   return (
     <div className="w-full flex flex-col">
-      {/* Curved Purple Gradient Header Banner */}
-      <div className="w-full relative pt-1 pb-12 bg-gradient-to-b from-[#6D5BFF] via-[#7B68FF] to-[#8E7FFF] rounded-b-[44px] flex flex-col items-center justify-center text-white px-5 shadow-sm">
-        {/* Soft background glows */}
-        <div className="absolute top-0 right-0 w-36 h-36 bg-white/10 rounded-full blur-2xl pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-28 h-28 bg-purple-950/15 rounded-full blur-xl pointer-events-none" />
+      {/* Curved Purple Header Banner with Real Background Image */}
+      <div className="w-full relative pt-20 pb-12 rounded-b-[44px] flex flex-col items-center justify-center text-white px-5 shadow-sm overflow-hidden bg-[#6D5BFF]">
+        {/* Real therapy / mindfulness background image */}
+        <img
+          src={profileBg}
+          alt="Healing space background"
+          className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
+        />
+
+        {/* Purple / Indigo gradient overlay to match Vellora palette & maintain high contrast */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#5643ED]/80 via-[#6D5BFF]/75 to-[#8A79FF]/85 backdrop-blur-[1px] pointer-events-none" />
+
+        {/* Soft atmospheric ambient light */}
+        <div className="absolute top-0 right-0 w-40 h-40 bg-white/15 rounded-full blur-2xl pointer-events-none" />
+        <div className="absolute bottom-0 left-0 w-32 h-32 bg-purple-950/20 rounded-full blur-xl pointer-events-none" />
 
         {/* User Avatar with white ring and edit pencil badge */}
-        <div className="relative mt-1">
+        <div className="relative mt-1 z-10">
           <Avatar
             src={userProfile.avatar}
             alt={userProfile.name}

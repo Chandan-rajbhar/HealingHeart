@@ -1,9 +1,12 @@
+import alikiPhoto from '../assets/aliki.jpg';
+import heroTherapy from '../assets/hero-therapy.jpg';
+
 export const heroData = {
   greeting: 'Good Morning,',
   name: 'Sarah',
   tagline: 'Safe space. Real healing.',
   sessionText: 'Your session: Today, 2:00 PM',
-  image: '/src/assets/hero-therapy.jpg',
+  image: heroTherapy,
 };
 
 export const moodOptions = [
@@ -108,6 +111,6 @@ export const therapistInfo = {
   role: 'Relationship & Trauma Therapist',
   credentials: ['LICSW', 'CSAT', 'CCPS'],
   experienceNote: '37+ years of experience in trauma & relationship therapy.',
-  photoPath: '/src/assets/aliki.jpg',
+  photoPath: alikiPhoto,
   fallbackInitials: 'AP',
 };

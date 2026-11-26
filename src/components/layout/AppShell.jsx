@@ -32,7 +32,11 @@ export default function AppShell({
       {isDesktop && (
         <StatusBar
           isDarkText={activeTab !== 'profile'}
-          className={activeTab === 'profile' ? 'bg-[#6D5BFF]' : 'bg-[#F7F5FF]'}
+          className={
+            activeTab === 'profile'
+              ? 'bg-transparent text-white absolute top-0 left-0 right-0 z-40'
+              : 'bg-[#F7F5FF]'
+          }
         />
       )}
 
@@ -43,6 +47,7 @@ export default function AppShell({
         onNotificationClick={onNotificationClick}
         onProfileClick={onProfileClick}
         onSettingsClick={onSettingsClick}
+        className={activeTab === 'profile' ? 'absolute top-0 left-0 right-0 z-30 bg-transparent' : ''}
       />
 
       {/* 3. Middle scroll area: ONLY this area scrolls (flex-1, min-height 0) */}

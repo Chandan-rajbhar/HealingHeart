@@ -26,7 +26,7 @@ export default function TherapistCard({
             <img
               src={therapistInfo.photoPath}
               alt={therapistInfo.name}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-top"
               onError={() => setImgError(true)}
               loading="lazy"
             />

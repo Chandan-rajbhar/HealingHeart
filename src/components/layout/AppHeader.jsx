@@ -102,7 +102,7 @@ export default function AppHeader({
       >
         <div className="flex items-center gap-2.5">
           <Avatar
-            src={user?.therapistAvatar || '/src/assets/avatar-aliki.svg'}
+            src={user?.therapistAvatar || '/src/assets/avatar-aliki.jpg'}
             alt="Aliki Pishev, LICSW"
             size="sm"
             status="online"
@@ -132,7 +132,7 @@ export default function AppHeader({
   if (activeTab === 'profile') {
     return (
       <header
-        className={`w-full px-5 pt-3 pb-1 flex items-center justify-end z-30 shrink-0 bg-[#6D5BFF] text-white ${className}`}
+        className={`w-full px-5 pt-3 pb-1 flex items-center justify-end z-30 shrink-0 bg-transparent text-white ${className}`}
         style={{ paddingTop: 'calc(12px + env(safe-area-inset-top, 0px))' }}
       >
         <button

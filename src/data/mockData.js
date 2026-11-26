@@ -1,15 +1,15 @@
-import avatarSarah from '../assets/avatar-sarah.svg';
-import avatarAliki from '../assets/avatar-aliki.svg';
-import avatarEmily from '../assets/avatar-emily.svg';
-import avatarSarahLee from '../assets/avatar-sarah-lee.svg';
-import serviceIndividual from '../assets/service-individual.svg';
-import serviceCouples from '../assets/service-couples.svg';
-import serviceIntensives from '../assets/service-intensives.svg';
-import serviceWorkshops from '../assets/service-workshops.svg';
-import planMorning from '../assets/plan-morning.svg';
-import planJournal from '../assets/plan-journal.svg';
-import planWater from '../assets/plan-water.svg';
-import planEvening from '../assets/plan-evening.svg';
+import avatarSarah from '../assets/avatar-sarah.jpg';
+import avatarAliki from '../assets/avatar-aliki.jpg';
+import avatarEmily from '../assets/avatar-emily.jpg';
+import avatarSarahLee from '../assets/avatar-sarah-lee.jpg';
+import serviceIndividual from '../assets/service-individual.jpg';
+import serviceCouples from '../assets/service-couples.jpg';
+import serviceIntensives from '../assets/service-intensives.jpg';
+import serviceWorkshops from '../assets/service-workshops.jpg';
+import planMorning from '../assets/plan-morning.jpg';
+import planJournal from '../assets/plan-journal.jpg';
+import planWater from '../assets/plan-water.jpg';
+import planEvening from '../assets/plan-evening.jpg';
 
 export const userProfile = {
   name: 'Sarah Mitchell',
