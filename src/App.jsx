@@ -6,11 +6,13 @@ import ServicesScreen from './screens/ServicesScreen';
 import ChatScreen from './screens/ChatScreen';
 import ProfileScreen from './screens/ProfileScreen';
 import BookSessionScreen from './screens/BookSessionScreen';
+import NotificationsScreen from './screens/NotificationsScreen';
 import { userProfile } from './data/mockData';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('home');
   const [isBookingOpen, setIsBookingOpen] = useState(false);
+  const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
   const [initialBookingService, setInitialBookingService] = useState('ind');
   const [notificationToast, setNotificationToast] = useState(null);
 
@@ -48,7 +50,7 @@ export default function App() {
             onTabChange={(tab) => setActiveTab(tab)}
             onOpenBooking={() => setIsBookingOpen(true)}
             user={userProfile}
-            onNotificationClick={() => showToast('You have 1 new reminder from Aliki Pishev.')}
+            onNotificationClick={() => setIsNotificationsOpen(true)}
             onProfileClick={() => setActiveTab('profile')}
             onSettingsClick={() => showToast('Settings preferences saved.')}
             isDesktop={isDesktop}
@@ -99,6 +101,22 @@ export default function App() {
                 setIsBookingOpen(false);
               }}
               onConfirmBooking={handleConfirmBooking}
+              isDesktop={isDesktop}
+            />
+          )}
+
+          {/* Dedicated Full Page Screen: Notifications (Slide in from right, NO BottomNav) */}
+          {isNotificationsOpen && (
+            <NotificationsScreen
+              onBack={() => setIsNotificationsOpen(false)}
+              onNavigate={(tab) => {
+                setActiveTab(tab);
+                setIsNotificationsOpen(false);
+              }}
+              onOpenBooking={() => {
+                setIsNotificationsOpen(false);
+                setIsBookingOpen(true);
+              }}
               isDesktop={isDesktop}
             />
           )}

@@ -77,9 +77,10 @@ export default function AppHeader({
             type="button"
             onClick={onNotificationClick}
             aria-label="Notifications"
-            className="w-8.5 h-8.5 rounded-full bg-white border border-[#EAE6F8] text-[#1E1B3A] hover:text-[#6D5BFF] flex items-center justify-center shadow-xs transition-colors cursor-pointer"
+            className="w-8.5 h-8.5 rounded-full bg-white border border-[#EAE6F8] text-[#1E1B3A] hover:text-[#6D5BFF] flex items-center justify-center shadow-xs transition-colors cursor-pointer relative"
           >
             <Bell size={16} strokeWidth={2.2} />
+            <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-[#EF4444] rounded-full ring-2 ring-white" />
           </button>
           <Avatar
             src={user?.avatar}
